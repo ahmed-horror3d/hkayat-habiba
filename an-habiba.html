@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عن حكايات حبيبة | مين بيكتب القصص وإزاي بتتعمل</title>
+<meta name="description" content="حكايات حبيبة سلسلة قصص رعب كرتونية بالعامية المصرية والخليجية على يوتيوب. هنا بنشرح مين بيكتب القصص وإزاي بتتحول لحلقة متحركة.">
+<link rel="canonical" href="https://ahmed-horror3d.github.io/hkayat-habiba/an-habiba.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="عن حكايات حبيبة">
+<meta property="og:description" content="مين بيكتب القصص، وإزاي بتتحول لحلقة متحركة.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">حكايات <span>حبيبة</span></a>
+    <nav class="nav">
+      <a href="qesas-re3b-maktooba.html">القصص</a>
+      <a href="https://www.youtube.com/channel/UCQ0vTbrg-jtcYdORlVzvn6g" rel="noopener">القناة</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="crumbs"><a href="index.html">الرئيسية</a> / عن حكايات حبيبة</p>
+  <h1>عن حكايات حبيبة</h1>
+  <p class="lead">«حكايات حبيبة» سلسلة قصص رعب كرتونية على يوتيوب، بتبدأ من حاجة عادية جداً في بيت مصري: مفتاح قديم، فيشة متشالة، جرس مصعد بيقف لوحده، عداد بيلف من غير كهربا. وبعد كده الحكاية بتقلب.</p>
+
+  <h2>إزاي بنعمل الحلقة</h2>
+  <p>كل قصة بتتكتب الأول كسكريبت كامل: المشهد، الحوار، والنهاية. بعد كده بنجهّز المشاهد الكرتونية بأدوات الذكاء الاصطناعي، ونسجّل الصوت، ونحط الموسيقى والمؤثرات. الحلقة بتطلع في الآخر ١٠–١٥ دقيقة، والشورتس بتتقطع منها.</p>
+  <p>الموقع ده بيحط القصة المكتوبة في مكان واحد، عشان اللي بيحب يقرا يلاقيها كاملة من غير ما يدوّر في وصف الفيديو.</p>
+
+  <h2>القصص من هنا</h2>
+  <p>مفيش قصة في الموقع ده منقولة من موقع تاني ولا من كتاب. كلها مكتوبة للقناة، وأسماء الشخصيات والأماكن جزء من الحكاية.</p>
+
+  <h2>اللهجة</h2>
+  <p>القصص المصرية بالعامية المصرية، والقصص الخليجية بلهجة خليجية. بنكتبها بالشكل اللي الناس بتتكلم بيه فعلاً، مش بعربية فصحى جافة.</p>
+
+  <div class="note">المشاهد الكرتونية في الحلقات معمولة بأدوات الذكاء الاصطناعي، والقصة والحوار مكتوبين خصيصاً للقناة. لو شفت أي مشكلة في قصة أو في معلومة على الموقع، اكتبلنا في تعليق على القناة.</div>
+
+  <a class="sub" href="https://www.youtube.com/channel/UCQ0vTbrg-jtcYdORlVzvn6g" rel="noopener">
+    <strong>القناة على يوتيوب</strong>
+    حبيبة | قصص رعب وغموض
+  </a>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="index.html">الرئيسية</a> · <a href="qesas-re3b-maktooba.html">قصص رعب مكتوبة</a> · <a href="https://www.youtube.com/channel/UCQ0vTbrg-jtcYdORlVzvn6g" rel="noopener">القناة على يوتيوب</a></p>
+    <p>© 2026 حكايات حبيبة.</p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('[data-yt]').forEach(function(el){
+  el.addEventListener('click',function(){
+    if(el.classList.contains('playing'))return;
+    var id=el.getAttribute('data-yt');
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+    f.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture');
+    f.setAttribute('allowfullscreen','');
+    f.setAttribute('title',el.getAttribute('data-title')||'');
+    el.innerHTML='';el.appendChild(f);el.classList.add('playing');
+  });
+});
+</script>
+</body>
+</html>

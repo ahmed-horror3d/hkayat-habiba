@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahmed-horror3d.github.io/hkayat-habiba/sitemap.xml
